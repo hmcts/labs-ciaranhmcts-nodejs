@@ -27,6 +27,9 @@
     "@hmcts/nodejs-healthcheck": "1.8.6",
     "@hmcts/nodejs-logging": "4.0.4",
     "@hmcts/properties-volume": "0.0.14",
+    "@opentelemetry/api": "1.9.1",
+    "@opentelemetry/core": "2.12.1",
+    "@opentelemetry/sdk-trace": "2.12.1",
     "@types/body-parser": "1.19.6",
     "@types/config": "3.3.5",
     "@types/cookie-parser": "1.4.10",
@@ -37,7 +40,7 @@
     "@types/lodash": "4.14.195",
     "@types/nunjucks": "3.2.6",
     "@types/require-directory": "2.1.7",
-    "applicationinsights": "2.7.0",
+    "applicationinsights": "3.14.0",
     "axios": "1.20.0",
     "body-parser": "2.4.0",
     "config": "3.3.12",
@@ -65,7 +68,8 @@
     "tar": "8.0.2",
     "ts-node": "10.9.2",
     "tsconfig-paths": "4.2.0",
-    "typescript": "5.0.4"
+    "typescript": "5.0.4",
+    "uuid": "12.0.1"
   },
   "devDependencies": {
     "@babel/core": "^7.26.10",
@@ -129,6 +133,16 @@
   "lint-staged": {
     "**/*": "prettier --write --ignore-unknown",
     "**/*.{js,ts}": "eslint --fix"
+  },
+  "resolutions": {
+    "@opentelemetry/core@npm:2.2.0": "npm:2.12.1",
+    "qs@npm:~6.5.2": "npm:6.16.1",
+    "qs@npm:~6.14.0": "npm:6.16.1",
+    "uuid@npm:^3.0.0": "npm:11.1.1",
+    "uuid@npm:^3.3.2": "npm:11.1.1",
+    "uuid@npm:^8.3.0": "npm:11.1.1",
+    "uuid@npm:^8.3.2": "npm:11.1.1",
+    "uuid@npm:11.1.0": "npm:11.1.1"
   },
   "packageManager": "yarn@4.8.1"
 }
