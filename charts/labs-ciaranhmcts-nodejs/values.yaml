@@ -9,4 +9,4 @@ nodejs:
   #      secrets:
   #        - AppInsightsInstrumentationKey
   environment:
-    FAVOURITE_FRUIT: pear
+    FAVOURITE_FRUIT: apple
