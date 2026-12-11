@@ -366,7 +366,7 @@ const RAW_RUNTIME_STATE =
           ["@opentelemetry/instrumentation", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.221.0"],\
           ["@opentelemetry/instrumentation-bunyan", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.66.0"],\
           ["@opentelemetry/instrumentation-console", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.3.0"],\
-          ["@opentelemetry/instrumentation-http", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.221.0"],\
+          ["@opentelemetry/instrumentation-http", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.222.0"],\
           ["@opentelemetry/instrumentation-mongodb", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.74.0"],\
           ["@opentelemetry/instrumentation-mysql", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.67.0"],\
           ["@opentelemetry/instrumentation-pg", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.73.0"],\
@@ -4716,6 +4716,14 @@ const RAW_RUNTIME_STATE =
           ["@opentelemetry/api-logs", "npm:0.221.0"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:0.222.0", {\
+        "packageLocation": "./.yarn/cache/@opentelemetry-api-logs-npm-0.222.0-a4d08e570d-bf6944ab9e.zip/node_modules/@opentelemetry/api-logs/",\
+        "packageDependencies": [\
+          ["@opentelemetry/api", "npm:1.9.1"],\
+          ["@opentelemetry/api-logs", "npm:0.222.0"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@opentelemetry/configuration", [\
@@ -4792,6 +4800,13 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
+      ["npm:2.11.0", {\
+        "packageLocation": "./.yarn/cache/@opentelemetry-core-npm-2.11.0-68bec9e864-934e4c1b96.zip/node_modules/@opentelemetry/core/",\
+        "packageDependencies": [\
+          ["@opentelemetry/core", "npm:2.11.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
       ["npm:2.12.1", {\
         "packageLocation": "./.yarn/cache/@opentelemetry-core-npm-2.12.1-52bfcbc2e8-98523e1039.zip/node_modules/@opentelemetry/core/",\
         "packageDependencies": [\
@@ -4805,6 +4820,20 @@ const RAW_RUNTIME_STATE =
           ["@opentelemetry/core", "npm:3.1.2"]\
         ],\
         "linkType": "SOFT"\
+      }],\
+      ["virtual:306ae012ff12c16d854188b00ff2efd365f8ae8cdf20345417fefb4b8f5ec920d4353488266687b1032b39f7ceb2a3e962fd0232a53446accb3158bbfd058b7a#npm:2.11.0", {\
+        "packageLocation": "./.yarn/__virtual__/@opentelemetry-core-virtual-9e0db089d8/0/cache/@opentelemetry-core-npm-2.11.0-68bec9e864-934e4c1b96.zip/node_modules/@opentelemetry/core/",\
+        "packageDependencies": [\
+          ["@opentelemetry/api", "npm:1.9.1"],\
+          ["@opentelemetry/core", "virtual:306ae012ff12c16d854188b00ff2efd365f8ae8cdf20345417fefb4b8f5ec920d4353488266687b1032b39f7ceb2a3e962fd0232a53446accb3158bbfd058b7a#npm:2.11.0"],\
+          ["@opentelemetry/semantic-conventions", "npm:1.45.0"],\
+          ["@types/opentelemetry__api", null]\
+        ],\
+        "packagePeers": [\
+          "@opentelemetry/api",\
+          "@types/opentelemetry__api"\
+        ],\
+        "linkType": "HARD"\
       }],\
       ["virtual:7ff2ee47d52b2577b96342fd3ce5df033ce942fc96e514dbad124e5db394a755a48a3bd14442f7090ad38e469f6cad9f140d1ba60a983614bc5f300ce7e977a2#npm:3.1.2", {\
         "packageLocation": "./.yarn/__virtual__/@opentelemetry-core-virtual-7d9af6f030/0/cache/@opentelemetry-core-npm-3.1.2-0962f5376c-60cb7779ad.zip/node_modules/@opentelemetry/core/",\
@@ -5145,6 +5174,29 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
+      ["npm:0.222.0", {\
+        "packageLocation": "./.yarn/cache/@opentelemetry-instrumentation-npm-0.222.0-42d3401080-eaca30301a.zip/node_modules/@opentelemetry/instrumentation/",\
+        "packageDependencies": [\
+          ["@opentelemetry/instrumentation", "npm:0.222.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:306ae012ff12c16d854188b00ff2efd365f8ae8cdf20345417fefb4b8f5ec920d4353488266687b1032b39f7ceb2a3e962fd0232a53446accb3158bbfd058b7a#npm:0.222.0", {\
+        "packageLocation": "./.yarn/__virtual__/@opentelemetry-instrumentation-virtual-6b2bcc3199/0/cache/@opentelemetry-instrumentation-npm-0.222.0-42d3401080-eaca30301a.zip/node_modules/@opentelemetry/instrumentation/",\
+        "packageDependencies": [\
+          ["@opentelemetry/api", "npm:1.9.1"],\
+          ["@opentelemetry/api-logs", "npm:0.222.0"],\
+          ["@opentelemetry/instrumentation", "virtual:306ae012ff12c16d854188b00ff2efd365f8ae8cdf20345417fefb4b8f5ec920d4353488266687b1032b39f7ceb2a3e962fd0232a53446accb3158bbfd058b7a#npm:0.222.0"],\
+          ["@types/opentelemetry__api", null],\
+          ["import-in-the-middle", "npm:3.7.1"],\
+          ["require-in-the-middle", "npm:8.0.1"]\
+        ],\
+        "packagePeers": [\
+          "@opentelemetry/api",\
+          "@types/opentelemetry__api"\
+        ],\
+        "linkType": "HARD"\
+      }],\
       ["virtual:3eab3d26005015522e0e1ad5e484ac6b55244492912882707ad9b0db49da36ed847e3e473b0a37a5db4ef08931a183665d8f21e64f3dc18a80b7e1f998a3e5f8#npm:0.211.0", {\
         "packageLocation": "./.yarn/__virtual__/@opentelemetry-instrumentation-virtual-1108e6b0ec/0/cache/@opentelemetry-instrumentation-npm-0.211.0-1431153acb-d9efa3bf91.zip/node_modules/@opentelemetry/instrumentation/",\
         "packageDependencies": [\
@@ -5229,20 +5281,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@opentelemetry/instrumentation-http", [\
-      ["npm:0.221.0", {\
-        "packageLocation": "./.yarn/cache/@opentelemetry-instrumentation-http-npm-0.221.0-10e04f7137-756848fedb.zip/node_modules/@opentelemetry/instrumentation-http/",\
+      ["npm:0.222.0", {\
+        "packageLocation": "./.yarn/cache/@opentelemetry-instrumentation-http-npm-0.222.0-e9115402c8-88dbf11ebc.zip/node_modules/@opentelemetry/instrumentation-http/",\
         "packageDependencies": [\
-          ["@opentelemetry/instrumentation-http", "npm:0.221.0"]\
+          ["@opentelemetry/instrumentation-http", "npm:0.222.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.221.0", {\
-        "packageLocation": "./.yarn/__virtual__/@opentelemetry-instrumentation-http-virtual-a785dbe69d/0/cache/@opentelemetry-instrumentation-http-npm-0.221.0-10e04f7137-756848fedb.zip/node_modules/@opentelemetry/instrumentation-http/",\
+      ["virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.222.0", {\
+        "packageLocation": "./.yarn/__virtual__/@opentelemetry-instrumentation-http-virtual-306ae012ff/0/cache/@opentelemetry-instrumentation-http-npm-0.222.0-e9115402c8-88dbf11ebc.zip/node_modules/@opentelemetry/instrumentation-http/",\
         "packageDependencies": [\
           ["@opentelemetry/api", "npm:1.9.1"],\
-          ["@opentelemetry/core", "virtual:9507e651a8bddce8b7d16f2cd0727daeb9b48c59c24ebbd6aded38ab173b537e3c358cda0c241b011f7dd2bb997b84287a809b907e912bddfb6d09e6839dc422#npm:2.10.0"],\
-          ["@opentelemetry/instrumentation", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.221.0"],\
-          ["@opentelemetry/instrumentation-http", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.221.0"],\
+          ["@opentelemetry/core", "virtual:306ae012ff12c16d854188b00ff2efd365f8ae8cdf20345417fefb4b8f5ec920d4353488266687b1032b39f7ceb2a3e962fd0232a53446accb3158bbfd058b7a#npm:2.11.0"],\
+          ["@opentelemetry/instrumentation", "virtual:306ae012ff12c16d854188b00ff2efd365f8ae8cdf20345417fefb4b8f5ec920d4353488266687b1032b39f7ceb2a3e962fd0232a53446accb3158bbfd058b7a#npm:0.222.0"],\
+          ["@opentelemetry/instrumentation-http", "virtual:9f2ed8bea6da1e6568bd081d0f4afa48fdd4e8ce10a81037044a33655d734ef272773eb56f7f281f9eba2bc6028feb4b6ef1621a7438caa758719b1b6beaf6d9#npm:0.222.0"],\
           ["@opentelemetry/semantic-conventions", "npm:1.45.0"],\
           ["@types/opentelemetry__api", null],\
           ["forwarded-parse", "npm:2.1.2"]\
