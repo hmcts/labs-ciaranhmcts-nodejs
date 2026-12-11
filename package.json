@@ -69,11 +69,14 @@
     "typescript": "5.0.4"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.5",
+    "@babel/core": "^7.26.9",
     "@babel/eslint-parser": "7.28.5",
     "@babel/preset-env": "^7.26.9",
     "@codeceptjs/allure-legacy": "^1.0.2",
     "@codeceptjs/configure": "^0.10.0",
+    "@eslint/compat": "^2.1.1",
+    "@eslint/eslintrc": "^3.3.7",
+    "@eslint/js": "^10.0.1",
     "@types/chai": "^5.2.1",
     "@types/chai-as-promised": "7.1.8",
     "@types/express": "4.17.25",
@@ -96,6 +99,7 @@
     "eslint-config-prettier": "8.8.0",
     "eslint-plugin-import": "2.27.5",
     "eslint-plugin-jest": "^27.2.1",
+    "globals": "^17.15.0",
     "html-webpack-plugin": "5.5.1",
     "husky": "8.0.3",
     "jest": "^29.4.0",
