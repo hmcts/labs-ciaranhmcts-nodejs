@@ -7,4 +7,4 @@ version: 0.0.7
 dependencies:
   - name: nodejs
     version: 3.2.0
-    repository: 'oci://hmctssbox.azurecr.io.azurecr.io/helm'
+    repository: 'oci://hmctssbox.azurecr.io/helm'
