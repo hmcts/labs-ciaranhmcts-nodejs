@@ -37,7 +37,6 @@ module.exports = defineConfig([
     },
 
     plugins: {
-      '@typescript-eslint': typescriptEslint,
       import: fixupPluginRules(_import),
     },
 
