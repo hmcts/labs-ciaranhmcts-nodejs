@@ -135,5 +135,8 @@
     "**/*": "prettier --write --ignore-unknown",
     "**/*.{js,ts}": "eslint --fix"
   },
-  "packageManager": "yarn@4.8.1"
+  "packageManager": "yarn@4.8.1",
+  "resolutions": {
+    "@opentelemetry/instrumentation-http@npm:^0.221.0": "0.222.0"
+  }
 }
