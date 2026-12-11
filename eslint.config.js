@@ -1,23 +1,32 @@
-const { defineConfig, globalIgnores } = require('eslint/config');
-
-const globals = require('globals');
-const tsParser = require('@typescript-eslint/parser');
-const typescriptEslint = require('@typescript-eslint/eslint-plugin');
-const _import = require('eslint-plugin-import');
-
-const { fixupPluginRules, fixupConfigRules } = require('@eslint/compat');
-
 const js = require('@eslint/js');
+const prettier = require('eslint-config-prettier');
+const importPlugin = require('eslint-plugin-import');
+const jest = require('eslint-plugin-jest');
+const globals = require('globals');
+const tseslint = require('typescript-eslint');
 
-const { FlatCompat } = require('@eslint/eslintrc');
-
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-  recommendedConfig: js.configs.recommended,
-  allConfig: js.configs.all,
-});
-
-module.exports = defineConfig([
+module.exports = tseslint.config(
+  {
+    ignores: [
+      'src/main/views/govuk/**',
+      'dist/**',
+      'coverage/**',
+      '**/*.d.ts',
+      'src/main/public/**',
+      'src/main/types/**',
+      'src/test/config.ts',
+      '**/*.js',
+      '**/*.cjs',
+      '**/*.mjs',
+      '.yarn/**',
+    ],
+  },
+  js.configs.recommended,
+  ...tseslint.configs.recommended,
+  importPlugin.flatConfigs.recommended,
+  importPlugin.flatConfigs.typescript,
+  jest.configs['flat/recommended'],
+  prettier,
   {
     languageOptions: {
       globals: {
@@ -26,92 +35,47 @@ module.exports = defineConfig([
         Atomics: 'readonly',
         SharedArrayBuffer: 'readonly',
       },
-
-      parser: tsParser,
       ecmaVersion: 2018,
       sourceType: 'module',
-
       parserOptions: {
         project: './tsconfig.eslint.json',
       },
     },
-
-    plugins: {
-      import: fixupPluginRules(_import),
+    settings: {
+      'import/resolver': {
+        typescript: true,
+        node: true,
+      },
     },
-
-    extends: fixupConfigRules(
-      compat.extends(
-        'eslint:recommended',
-        'plugin:import/errors',
-        'plugin:import/warnings',
-        'plugin:import/typescript',
-        'plugin:jest/recommended',
-        'plugin:@typescript-eslint/eslint-recommended',
-        'plugin:@typescript-eslint/recommended',
-        'prettier'
-      )
-    ),
-
     rules: {
       '@typescript-eslint/array-type': 'error',
       '@typescript-eslint/explicit-module-boundary-types': 'error',
       '@typescript-eslint/no-explicit-any': 'error',
       '@typescript-eslint/no-shadow': 'error',
-
-      '@typescript-eslint/no-unused-vars': [
-        'error',
-        {
-          ignoreRestSiblings: true,
-        },
-      ],
-
-      '@typescript-eslint/no-var-requires': 'off',
+      '@typescript-eslint/no-unused-vars': ['error', { ignoreRestSiblings: true }],
+      '@typescript-eslint/no-require-imports': 'off',
       curly: 'error',
       eqeqeq: 'error',
       'import/no-duplicates': 'error',
       'import/no-named-as-default': 'error',
-
       'import/order': [
         'error',
         {
-          alphabetize: {
-            caseInsensitive: false,
-            order: 'asc',
-          },
-
+          alphabetize: { caseInsensitive: false, order: 'asc' },
           'newlines-between': 'always',
         },
       ],
-
       'jest/prefer-to-have-length': 'error',
       'jest/valid-expect': 'off',
       'linebreak-style': ['error', 'unix'],
       'no-console': 'warn',
       'no-prototype-builtins': 'off',
       'no-return-await': 'error',
-
-      'no-unneeded-ternary': [
-        'error',
-        {
-          defaultAssignment: false,
-        },
-      ],
-
+      'no-unneeded-ternary': ['error', { defaultAssignment: false }],
       'object-curly-spacing': ['error', 'always'],
       'object-shorthand': ['error', 'properties'],
-
-      quotes: [
-        'error',
-        'single',
-        {
-          allowTemplateLiterals: false,
-          avoidEscape: true,
-        },
-      ],
-
+      quotes: ['error', 'single', { allowTemplateLiterals: false, avoidEscape: true }],
       semi: ['error', 'always'],
-
       'sort-imports': [
         'error',
         {
@@ -122,18 +86,5 @@ module.exports = defineConfig([
         },
       ],
     },
-  },
-  globalIgnores(['src/main/views/govuk/**/*']),
-  globalIgnores([
-    'dist/*',
-    'coverage/*',
-    '**/*.d.ts',
-    'src/main/public/',
-    'src/main/types/',
-    '**/jest.*config.js',
-    '**/.eslintrc.js',
-    'src/test/*/codecept.conf.js',
-    'src/test/config.ts',
-    '**/*.js',
-  ]),
-]);
+  }
+);
