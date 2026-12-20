@@ -51,7 +51,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jest", "npm:29.5.14"],\
           ["@types/lodash", "npm:4.14.195"],\
           ["@types/node", "npm:22.20.7"],\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["@types/pa11y", "npm:5.3.7"],\
           ["@types/require-directory", "npm:2.1.7"],\
           ["@types/serve-favicon", "npm:2.5.7"],\
@@ -6690,10 +6690,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@types/nunjucks", [\
-      ["npm:3.2.6", {\
-        "packageLocation": "./.yarn/cache/@types-nunjucks-npm-3.2.6-5125e5f97e-6b77fd2e5e.zip/node_modules/@types/nunjucks/",\
+      ["npm:3.2.7", {\
+        "packageLocation": "./.yarn/cache/@types-nunjucks-npm-3.2.7-96929cdc72-010881bf5b.zip/node_modules/@types/nunjucks/",\
         "packageDependencies": [\
-          ["@types/nunjucks", "npm:3.2.6"]\
+          ["@types/nunjucks", "npm:3.2.7"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -7726,7 +7726,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jest", "npm:29.5.14"],\
           ["@types/lodash", "npm:4.14.195"],\
           ["@types/node", "npm:22.20.7"],\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["@types/pa11y", "npm:5.3.7"],\
           ["@types/require-directory", "npm:2.1.7"],\
           ["@types/serve-favicon", "npm:2.5.7"],\
