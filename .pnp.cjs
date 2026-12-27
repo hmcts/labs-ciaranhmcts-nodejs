@@ -51,7 +51,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jest", "npm:29.5.14"],\
           ["@types/lodash", "npm:4.14.195"],\
           ["@types/node", "npm:22.20.7"],\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["@types/pa11y", "npm:5.3.7"],\
           ["@types/require-directory", "npm:2.1.7"],\
           ["@types/serve-favicon", "npm:2.5.7"],\
@@ -99,7 +99,7 @@ const RAW_RUNTIME_STATE =
           ["nock", "npm:13.3.1"],\
           ["node-gyp", "npm:13.2.0"],\
           ["nodemon", "npm:2.0.22"],\
-          ["nunjucks", "virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.4"],\
+          ["nunjucks", "virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.5"],\
           ["pa11y", "npm:9.1.1"],\
           ["playwright", "npm:1.55.1"],\
           ["postcss", "npm:8.5.34"],\
@@ -6690,10 +6690,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@types/nunjucks", [\
-      ["npm:3.2.6", {\
-        "packageLocation": "./.yarn/cache/@types-nunjucks-npm-3.2.6-5125e5f97e-6b77fd2e5e.zip/node_modules/@types/nunjucks/",\
+      ["npm:3.2.7", {\
+        "packageLocation": "./.yarn/cache/@types-nunjucks-npm-3.2.7-96929cdc72-010881bf5b.zip/node_modules/@types/nunjucks/",\
         "packageDependencies": [\
-          ["@types/nunjucks", "npm:3.2.6"]\
+          ["@types/nunjucks", "npm:3.2.7"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -7726,7 +7726,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jest", "npm:29.5.14"],\
           ["@types/lodash", "npm:4.14.195"],\
           ["@types/node", "npm:22.20.7"],\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["@types/pa11y", "npm:5.3.7"],\
           ["@types/require-directory", "npm:2.1.7"],\
           ["@types/serve-favicon", "npm:2.5.7"],\
@@ -7774,7 +7774,7 @@ const RAW_RUNTIME_STATE =
           ["nock", "npm:13.3.1"],\
           ["node-gyp", "npm:13.2.0"],\
           ["nodemon", "npm:2.0.22"],\
-          ["nunjucks", "virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.4"],\
+          ["nunjucks", "virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.5"],\
           ["pa11y", "npm:9.1.1"],\
           ["playwright", "npm:1.55.1"],\
           ["postcss", "npm:8.5.34"],\
@@ -15772,22 +15772,22 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["nunjucks", [\
-      ["npm:3.2.4", {\
-        "packageLocation": "./.yarn/cache/nunjucks-npm-3.2.4-c2cdc53bf5-8decb8bb76.zip/node_modules/nunjucks/",\
+      ["npm:3.2.5", {\
+        "packageLocation": "./.yarn/cache/nunjucks-npm-3.2.5-f3588f89b9-ac83b319e9.zip/node_modules/nunjucks/",\
         "packageDependencies": [\
-          ["nunjucks", "npm:3.2.4"]\
+          ["nunjucks", "npm:3.2.5"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.4", {\
-        "packageLocation": "./.yarn/__virtual__/nunjucks-virtual-107b2565e7/0/cache/nunjucks-npm-3.2.4-c2cdc53bf5-8decb8bb76.zip/node_modules/nunjucks/",\
+      ["virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.5", {\
+        "packageLocation": "./.yarn/__virtual__/nunjucks-virtual-85619d528b/0/cache/nunjucks-npm-3.2.5-f3588f89b9-ac83b319e9.zip/node_modules/nunjucks/",\
         "packageDependencies": [\
           ["@types/chokidar", null],\
           ["a-sync-waterfall", "npm:1.0.1"],\
           ["asap", "npm:2.0.6"],\
           ["chokidar", null],\
           ["commander", "npm:5.1.0"],\
-          ["nunjucks", "virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.4"]\
+          ["nunjucks", "virtual:0fe8ae6be068d2f30e6e1c4ad9d0c715db41428fa3e9a2c42a5aa8d93fba288315271172dae737de2f4d34a9b38ebab987b8667f4cbf6aa1a2f33cbd30fb6c1b#npm:3.2.5"]\
         ],\
         "packagePeers": [\
           "@types/chokidar",\
